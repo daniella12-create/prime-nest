@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrimeNest</title>
+  <link rel="stylesheet" href="stylo.css" />
+  <link rel="stylesheet" href="contact.css" />
+  <link rel="stylesheet" href="properties.css" />
+  <link rel="stylesheet" href="add_property.css" />
+  
+<script type="text/javascript">
+  var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+  (function(){
+  var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+  s1.async=true;
+  s1.src='https://embed.tawk.to/689b21ffe766eb19273c4a69/1j2evpjv8';
+  s1.charset='UTF-8';
+  s1.setAttribute('crossorigin','*');
+  s0.parentNode.insertBefore(s1,s0);
+  })();
+  </script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">PrimeNest</div>
+    <nav>
+      <a href="#" class="active">Home</a>
+      <a href="#">About</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Services</a>
+      <a href="#" class="btn-contact">Contact Us</a>
+    </nav>
+  </header>
+  <section class="hero">
+    <div class="hero-text">
+      <span class="welcome">WELCOME TO PrimeNest</span>
+      <h1>Discover Your Dream <span class="highlight">Home</span></h1>
+      <p>
+        Where the future of architecture intertwines with sustainability to create transformative spaces.
+        We are pioneers in crafting environments that enhance human interactions and respect our planet.
+      </p>
+      <a href="property.html" class="btn-get-started">Get Started →</a>
+    </div>
+    <div class="hero-image">
+      <img src="image.jpeg" alt="Luxury Modern House">
+    </div>
+  </section>
+
+
+
+  <section class="property-listing">
+    <h1>Explore Our Properties</h1>
+    <p>Enjoy the variety of 150+ different properties in the market!</p>
+    <!-- Search Bar -->
+<div class="search-bar">
+    <input type="text" placeholder="Location">
+    <select>
+        <option>Price Range</option>
+        <option>Under $2,000</option>
+        <option>$2,000 - $4,000</option>
+        <option>$4,000 - $6,000</option>
+        <option>Over $6,000</option>
+    </select>
+    <select>
+        <option>Bedrooms</option>
+        <option>1+</option>
+        <option>2+</option>
+        <option>3+</option>
+        <option>4+</option>
+    </select>
+    <select>
+        <option>Bathrooms</option>
+        <option>1+</option>
+        <option>2+</option>
+        <option>3+</option>
+    </select>
+    <button>Search</button>
+</div>
+
+
+    <div class="properties">
+      <div class="property-card">
+        <img src="https://i.pinimg.com/1200x/b8/19/41/b81941d958cec7da7d38ab7592bc5171.jpg" alt="Modern Estate with Private Pool">
+        <h3>Elegant Two-Story Modern Home</h3>
+        <p>$4,500/mo - Manhattan, New York, NY</p>
+        <a href="property_details.html">
+          <button>View Details</button>
+        </a>
+      </div>
+      
+      <div class="property-card">
+        <img src="https://i.pinimg.com/736x/bc/fd/12/bcfd12fbff27259f40d004e3e71fca9f.jpg" alt="Modern Estate with Private Pool">
+        <h3>Modern Estate with Private Pool</h3>
+        <p>$4,800/mo - Upper West Side, New York, NY</p>
+        <a href="property_details.html">
+          <button>View Details</button>
+        </a>
+      </div>
+      
+      <div class="property-card">
+        <img src="https://i.pinimg.com/736x/95/62/47/9562479816ab3843cbc053d74d1ccd16.jpg" alt="Luxury Home with Sunset Views">
+        <h3> Luxury Home with Sunset Views</h3>
+        <p>$5,200/mo - Astoria, Queens, NY</p>
+        <a href="property_details.html">
+          <button>View Details</button>
+        </a>
+      </div> 
+      
+      <div class="property-card">
+        <img src="https://i.pinimg.com/1200x/9a/79/39/9a79390ccacf3b2d16be0de8a7fc3342.jpg" alt="Cozy Family Home">
+        <h3>Cozy Family Home</h3>
+        <p>$3,200/mo - Brooklyn, NY</p>
+        <a href="property_details.html">
+          <button>View Details</button>
+        </a>
+      </div>
+      
+      <div class="property-card">
+        <img src="https://i.pinimg.com/1200x/45/f9/cc/45f9ccbb91e76be9aa23f37d780c6cf5.jpg" alt="Chic Downtown Apartment">
+        <h3>Chic Downtown Apartment</h3>
+        <p>$2,800/mo - Downtown, Manhattan, NY</p>
+        <a href="property_details.html">
+          <button>View Details</button>
+        </a>
+      </div>
+      
+      <div class="property-card">
+        <img src="https://i.pinimg.com/736x/36/6a/99/366a99b33a2c986e7d92db9c7d47d0a5.jpg" alt="Spacious Country Villa">
+        <h3>Spacious Country Villa</h3>
+        <p>$6,500/mo - Westchester, NY</p>
+        <a href="property_details.html">
+          <button>View Details</button>
+        </a>
+      </div>
+
+    </div>
+
+    <button class="load-more">Load More</button>
+  </section>
+
+
+  <div class="container">
+    <h2>Add a Property</h2>
+    <form>
+      <div class="form-group">
+        <label for="title">Title</label>
+        <input type="text" id="title" name="title" placeholder="Cozy 2-bedroom apartment" required />
+      </div>
+
+      <div class="form-group">
+        <label for="description">Description</label>
+        <textarea id="description" name="description" placeholder="Enter property details..." required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="price">Price (USD)</label>
+        <input type="number" id="price" name="price" placeholder="1000" required />
+      </div>
+
+      <div class="form-group">
+        <label for="location">Location</label>
+        <input type="text" id="location" name="location" placeholder="New York, NY" required />
+      </div>
+
+      <div class="form-group">
+        <label for="image">Upload Image</label>
+        <input type="file" id="image" name="image" accept="image/*" />
+      </div>
+
+      <button type="submit" class="submit-btn">Submit Property</button>
+    </form>
+  </div>
+
+
+  <section class="contact-section">
+    <div class="contact-info">
+        <h2>Get in Touch</h2>
+        <p>We’d love to hear from you! Whether you’re buying, selling, or renting, our team is here to help you find your perfect home.</p>
+        
+        <ul>
+            <li><strong> Office:</strong> 123 Main Street, New York, NY</li>
+            <li><strong> Phone:</strong> (555) 123-4567</li>
+            <li><strong> Email:</strong> info@renthome.com</li>
+        </ul>
+    </div>
+
+    <div class="contact-form">
+        <h2>Contact Form</h2>
+        <form action="#" method="post">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Your Phone Number" required>
+
+            <label for="location">Preferred Location</label>
+            <input type="text" id="location" name="location" placeholder="e.g.,Manhattan, NewYork" required>
+
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about the property you're looking for..." required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+
+</body>
